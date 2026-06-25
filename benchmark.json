@@ -1,0 +1,39 @@
+{
+  "dataset": "spring-petclinic-full",
+  "tool": "IlmarAI",
+  "source_language": "Java",
+  "target_language": "Rust",
+  "total_java_files": 30,
+  "total_metrics_entries": 26,
+  "first_try_success": 26,
+  "after_repair_success": 0,
+  "failed": 0,
+  "infra_failure": 0,
+  "success_rate_pct": 100.0,
+  "cargo_check_passed_count": 26,
+  "cargo_test_passed_count": 0,
+  "total_todo_count": 0,
+  "total_unimplemented_count": 0,
+  "total_empty_function_count": 0,
+  "total_loc_generated": 1217,
+  "total_tokens": 90861,
+  "avg_seconds_per_file": 10.28,
+  "total_pipeline_seconds": 339.3,
+  "total_cost_usd": 0.0181,
+  "model": "qwen2.5-coder:14b (ollama)",
+  "date": "2026-06-07",
+  "caveats": [
+    "Petclinic is well-structured — not representative of messy enterprise codebases.",
+    "Java tests were not converted; no new Rust tests were generated.",
+    "Local 14B model used — cloud models (Claude, GPT-4) may perform differently.",
+    "100% first-try is exceptional — more complex repos show 60-70% first-try."
+  ],
+  "category_breakdown": {
+    "plain_java": {"count": 9, "cargo_check_passed": 9, "avg_density": 0.99},
+    "entity": {"count": 6, "cargo_check_passed": 6, "avg_density": 0.99},
+    "controller": {"count": 6, "cargo_check_passed": 6, "avg_density": 0.98},
+    "repository": {"count": 2, "cargo_check_passed": 2, "avg_density": 1.0},
+    "service": {"count": 1, "cargo_check_passed": 1, "avg_density": 1.0},
+    "configuration": {"count": 2, "cargo_check_passed": 2, "avg_density": 1.0}
+  }
+}

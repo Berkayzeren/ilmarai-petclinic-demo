@@ -1,0 +1,751 @@
+2026-06-07 16:54:54 [INFO] petclinic_benchmark: ============================================================
+2026-06-07 16:54:54 [INFO] petclinic_benchmark: Spring Petclinic Full Benchmark başlıyor
+2026-06-07 16:54:54 [INFO] petclinic_benchmark: Model: qwen2.5-coder:14b (ollama)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark: ============================================================
+2026-06-07 16:54:54 [INFO] petclinic_benchmark: Petclinic cache: .repo_cache/spring-petclinic_45fcf317fcd3fee8aeaf9f4d0b72088b
+2026-06-07 16:54:54 [INFO] petclinic_benchmark: Yüklendi: 30 Java dosyası (non-test, src/main/java)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java (36 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java (38 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java (51 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java (51 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/model/Person.java (57 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/model/package-info.java (20 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/Owner.java (176 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java (176 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java (62 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/Pet.java (85 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/PetController.java (183 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/PetType.java (30 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java (62 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java (39 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java (64 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/Visit.java (68 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/VisitController.java (114 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/owner/package-info.java (16 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/package-info.java (16 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java (53 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/system/CrashController.java (37 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java (60 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java (30 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/system/package-info.java (16 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/vet/Specialty.java (32 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/vet/Vet.java (74 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/vet/VetController.java (78 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java (58 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/vet/Vets.java (43 LOC)
+2026-06-07 16:54:54 [INFO] petclinic_benchmark:   → src/main/java/org/springframework/samples/petclinic/vet/package-info.java (16 LOC)
+2026-06-07 16:54:54 [INFO] agents: Symbol Registry created for job: c8d4d304fe2a
+2026-06-07 16:54:54 [INFO] agents: Proje düzeyinde mimari plan oluşturuluyor (30 dosya)…
+2026-06-07 16:54:54 [INFO] agents: [Agent: ProjectArchitect] [Model: qwen2.5-coder:14b (ollama)] Mimari plan oluşturuluyor…
+2026-06-07 16:54:54 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:55:11 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 2200 karakter
+2026-06-07 16:55:11 [INFO] agents: Mimari plan tamamlandı. Dosya dönüşümü başlıyor…
+2026-06-07 16:55:11 [INFO] agents: Registry populated: 14 symbols, 16 type mappings, 1 patterns
+2026-06-07 16:55:11 [INFO] agents: Dependency ordering applied. Conversion order: PetClinicApplication.java -> BaseEntity.java -> Person.java -> NamedEntity.java -> Specialty.java -> Vet.java -> PetClinicRuntimeHints.java -> package-info.java -> PetType.java -> Visit.java -> Pet.java -> Owner.java -> OwnerController.java -> OwnerRepository.java -> PetController.java -> PetTypeFormatter.java -> PetTypeRepository.java -> PetValidator.java -> VisitController.java -> package-info.java -> package-info.java -> CacheConfiguration.java -> CrashController.java -> WebConfiguration.java -> WelcomeController.java -> package-info.java -> Vets.java -> VetController.java -> VetRepository.java -> package-info.java
+2026-06-07 16:55:11 [INFO] agents: Shared traits file generated: src/shared/traits.rs
+2026-06-07 16:55:11 [INFO] agents: Shared error types file generated: src/shared/errors.rs
+2026-06-07 16:55:11 [INFO] agents: Dönüştürülüyor [1/30]: src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java
+2026-06-07 16:55:11 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java
+2026-06-07 16:55:11 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:55:17 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 709 karakter
+2026-06-07 16:55:17 [INFO] agents: ✅ [1/30] src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java → src/petclinicapplication.rs | 6.1s | Java:36L → Rust:21L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:55:18 [INFO] agents: Dönüştürülüyor [2/30]: src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+2026-06-07 16:55:18 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+2026-06-07 16:55:18 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:55:25 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 936 karakter
+2026-06-07 16:55:25 [INFO] agents: ✅ [2/30] src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java → src/baseentity.rs | 6.6s | Java:51L → Rust:31L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:55:26 [INFO] agents: Dönüştürülüyor [3/30]: src/main/java/org/springframework/samples/petclinic/model/Person.java
+2026-06-07 16:55:26 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/model/Person.java
+2026-06-07 16:55:26 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:55:33 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1173 karakter
+2026-06-07 16:55:33 [INFO] agents: ✅ [3/30] src/main/java/org/springframework/samples/petclinic/model/Person.java → src/person.rs | 7.7s | Java:57L → Rust:38L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:55:34 [INFO] agents: Dönüştürülüyor [4/30]: src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+2026-06-07 16:55:34 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+2026-06-07 16:55:34 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:55:41 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1063 karakter
+2026-06-07 16:55:41 [INFO] agents: ✅ [4/30] src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java → src/namedentity.rs | 7.0s | Java:51L → Rust:35L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:55:42 [INFO] agents: Dönüştürülüyor [5/30]: src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+2026-06-07 16:55:42 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+2026-06-07 16:55:42 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:55:49 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 962 karakter
+2026-06-07 16:55:49 [INFO] agents: ✅ [5/30] src/main/java/org/springframework/samples/petclinic/vet/Specialty.java → src/models/specialty.rs | 6.6s | Java:32L → Rust:32L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:55:50 [INFO] agents: Dönüştürülüyor [6/30]: src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+2026-06-07 16:55:50 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+2026-06-07 16:55:50 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:56:01 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1614 karakter
+2026-06-07 16:56:01 [INFO] agents: ✅ [6/30] src/main/java/org/springframework/samples/petclinic/vet/Vet.java → src/models/vet.rs | 10.9s | Java:74L → Rust:47L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:56:02 [INFO] agents: Dönüştürülüyor [7/30]: src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java
+2026-06-07 16:56:02 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java
+2026-06-07 16:56:02 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:56:09 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1133 karakter
+2026-06-07 16:56:09 [INFO] agents: ✅ [7/30] src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java → src/petclinicruntimehints.rs | 7.2s | Java:38L → Rust:24L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:56:10 [INFO] agents: Dönüştürülüyor [8/30]: src/main/java/org/springframework/samples/petclinic/model/package-info.java
+2026-06-07 16:56:10 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/model/package-info.java
+2026-06-07 16:56:10 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:56:13 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 337 karakter
+2026-06-07 16:56:13 [INFO] agents: ✅ [8/30] src/main/java/org/springframework/samples/petclinic/model/package-info.java → src/package-info.rs | 2.8s | Java:20L → Rust:1L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:56:14 [INFO] agents: Dönüştürülüyor [9/30]: src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+2026-06-07 16:56:14 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/PetType.java
+2026-06-07 16:56:14 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:56:21 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1051 karakter
+2026-06-07 16:56:21 [INFO] agents: ✅ [9/30] src/main/java/org/springframework/samples/petclinic/owner/PetType.java → src/pettype.rs | 6.8s | Java:30L → Rust:33L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:56:22 [INFO] agents: Dönüştürülüyor [10/30]: src/main/java/org/springframework/samples/petclinic/owner/Visit.java
+2026-06-07 16:56:22 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/Visit.java
+2026-06-07 16:56:22 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:56:31 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1396 karakter
+2026-06-07 16:56:31 [INFO] agents: ✅ [10/30] src/main/java/org/springframework/samples/petclinic/owner/Visit.java → src/visit.rs | 9.1s | Java:68L → Rust:44L | todo:0 unwrap:1 empty:0 density:0.95
+2026-06-07 16:56:32 [INFO] agents: Dönüştürülüyor [11/30]: src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+2026-06-07 16:56:32 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+2026-06-07 16:56:32 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:56:42 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1247 karakter
+2026-06-07 16:56:42 [INFO] agents: ✅ [11/30] src/main/java/org/springframework/samples/petclinic/owner/Pet.java → src/pet.rs | 9.5s | Java:85L → Rust:45L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:56:43 [INFO] agents: Dönüştürülüyor [12/30]: src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+2026-06-07 16:56:43 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/Owner.java
+2026-06-07 16:56:43 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:57:02 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 2865 karakter
+2026-06-07 16:57:02 [INFO] agents: ✅ [12/30] src/main/java/org/springframework/samples/petclinic/owner/Owner.java → src/owner.rs | 19.8s | Java:176L → Rust:110L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:57:03 [INFO] agents: Dönüştürülüyor [13/30]: src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+2026-06-07 16:57:03 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java
+2026-06-07 16:57:03 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:57:18 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1968 karakter
+2026-06-07 16:57:18 [INFO] agents: ✅ [13/30] src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java → src/ownercontroller.rs | 14.6s | Java:176L → Rust:64L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:57:19 [INFO] agents: Dönüştürülüyor [14/30]: src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java
+2026-06-07 16:57:19 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java
+2026-06-07 16:57:19 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:57:37 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 2996 karakter
+2026-06-07 16:57:37 [INFO] agents: ✅ [14/30] src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java → src/ownerrepository.rs | 18.3s | Java:62L → Rust:79L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:57:38 [INFO] agents: Dönüştürülüyor [15/30]: src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+2026-06-07 16:57:38 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/PetController.java
+2026-06-07 16:57:38 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:57:50 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1484 karakter
+2026-06-07 16:57:50 [INFO] agents: ✅ [15/30] src/main/java/org/springframework/samples/petclinic/owner/PetController.java → src/petcontroller.rs | 11.8s | Java:183L → Rust:45L | todo:0 unwrap:2 empty:0 density:0.90
+2026-06-07 16:57:51 [INFO] agents: Dönüştürülüyor [16/30]: src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+2026-06-07 16:57:51 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java
+2026-06-07 16:57:51 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:58:04 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1925 karakter
+2026-06-07 16:58:04 [INFO] agents: ✅ [16/30] src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java → src/pettypeformatter.rs | 12.7s | Java:62L → Rust:52L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:58:05 [INFO] agents: Dönüştürülüyor [17/30]: src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java
+2026-06-07 16:58:05 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java
+2026-06-07 16:58:05 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:58:14 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1442 karakter
+2026-06-07 16:58:14 [INFO] agents: ✅ [17/30] src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java → src/pettyperepository.rs | 9.2s | Java:39L → Rust:44L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:58:15 [INFO] agents: Dönüştürülüyor [18/30]: src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java
+2026-06-07 16:58:15 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java
+2026-06-07 16:58:15 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:58:28 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1999 karakter
+2026-06-07 16:58:28 [INFO] agents: ✅ [18/30] src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java → src/petvalidator.rs | 13.3s | Java:64L → Rust:78L | todo:0 unwrap:1 empty:0 density:0.95
+2026-06-07 16:58:29 [INFO] agents: Dönüştürülüyor [19/30]: src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+2026-06-07 16:58:29 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/VisitController.java
+2026-06-07 16:58:29 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:58:46 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 2499 karakter
+2026-06-07 16:58:46 [INFO] agents: ✅ [19/30] src/main/java/org/springframework/samples/petclinic/owner/VisitController.java → src/visitcontroller.rs | 17.3s | Java:114L → Rust:88L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:58:47 [INFO] agents: Dönüştürülüyor [20/30]: src/main/java/org/springframework/samples/petclinic/owner/package-info.java
+2026-06-07 16:58:47 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/owner/package-info.java
+2026-06-07 16:58:47 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:58:55 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1345 karakter
+2026-06-07 16:58:55 [INFO] agents: ✅ [20/30] src/main/java/org/springframework/samples/petclinic/owner/package-info.java → src/package-info.rs | 7.9s | Java:16L → Rust:20L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:58:56 [INFO] agents: Dönüştürülüyor [21/30]: src/main/java/org/springframework/samples/petclinic/package-info.java
+2026-06-07 16:58:56 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/package-info.java
+2026-06-07 16:58:56 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:59:04 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1489 karakter
+2026-06-07 16:59:04 [INFO] agents: ✅ [21/30] src/main/java/org/springframework/samples/petclinic/package-info.java → src/package-info.rs | 7.8s | Java:16L → Rust:23L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:59:05 [INFO] agents: Dönüştürülüyor [22/30]: src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+2026-06-07 16:59:05 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java
+2026-06-07 16:59:05 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:59:13 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1323 karakter
+2026-06-07 16:59:13 [INFO] agents: ✅ [22/30] src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java → src/cacheconfiguration.rs | 7.4s | Java:53L → Rust:28L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:59:14 [INFO] agents: Dönüştürülüyor [23/30]: src/main/java/org/springframework/samples/petclinic/system/CrashController.java
+2026-06-07 16:59:14 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/system/CrashController.java
+2026-06-07 16:59:14 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:59:21 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1179 karakter
+2026-06-07 16:59:21 [INFO] agents: ✅ [23/30] src/main/java/org/springframework/samples/petclinic/system/CrashController.java → src/crashcontroller.rs | 7.8s | Java:37L → Rust:32L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:59:22 [INFO] agents: Dönüştürülüyor [24/30]: src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java
+2026-06-07 16:59:22 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java
+2026-06-07 16:59:22 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:59:40 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 3040 karakter
+2026-06-07 16:59:40 [INFO] agents: ✅ [24/30] src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java → src/webconfiguration.rs | 17.4s | Java:60L → Rust:107L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:59:41 [INFO] agents: Dönüştürülüyor [25/30]: src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java
+2026-06-07 16:59:41 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java
+2026-06-07 16:59:41 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:59:47 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 760 karakter
+2026-06-07 16:59:47 [INFO] agents: ✅ [25/30] src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java → src/welcomecontroller.rs | 5.9s | Java:30L → Rust:25L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:59:48 [INFO] agents: Dönüştürülüyor [26/30]: src/main/java/org/springframework/samples/petclinic/system/package-info.java
+2026-06-07 16:59:48 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/system/package-info.java
+2026-06-07 16:59:48 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 16:59:55 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1160 karakter
+2026-06-07 16:59:55 [INFO] agents: ✅ [26/30] src/main/java/org/springframework/samples/petclinic/system/package-info.java → src/package-info.rs | 7.1s | Java:16L → Rust:20L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 16:59:56 [INFO] agents: Dönüştürülüyor [27/30]: src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+2026-06-07 16:59:56 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+2026-06-07 16:59:56 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 17:00:02 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 839 karakter
+2026-06-07 17:00:02 [INFO] agents: ✅ [27/30] src/main/java/org/springframework/samples/petclinic/vet/Vets.java → src/services/vet_service.rs | 6.5s | Java:43L → Rust:26L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 17:00:03 [INFO] agents: Dönüştürülüyor [28/30]: src/main/java/org/springframework/samples/petclinic/vet/VetController.java
+2026-06-07 17:00:03 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/vet/VetController.java
+2026-06-07 17:00:03 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 17:00:18 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 2141 karakter
+2026-06-07 17:00:18 [INFO] agents: ✅ [28/30] src/main/java/org/springframework/samples/petclinic/vet/VetController.java → src/routes/vet_routes.rs | 14.8s | Java:78L → Rust:51L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 17:00:19 [INFO] agents: Dönüştürülüyor [29/30]: src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java
+2026-06-07 17:00:19 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java
+2026-06-07 17:00:19 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 17:00:25 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 897 karakter
+2026-06-07 17:00:25 [INFO] agents: ✅ [29/30] src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java → src/repositories/vet_repository.rs | 6.0s | Java:58L → Rust:17L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 17:00:26 [INFO] agents: Dönüştürülüyor [30/30]: src/main/java/org/springframework/samples/petclinic/vet/package-info.java
+2026-06-07 17:00:26 [INFO] agents: [Agent: ProjectCoder] [Model: qwen2.5-coder:14b (ollama)] Dönüştürülüyor: src/main/java/org/springframework/samples/petclinic/vet/package-info.java
+2026-06-07 17:00:26 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] İstek gönderiliyor (num_ctx=16384, num_predict=8192)…
+2026-06-07 17:00:33 [DEBUG] agents: [Model: qwen2.5-coder:14b (ollama)] Yanıt alındı — 1244 karakter
+2026-06-07 17:00:33 [INFO] agents: ✅ [30/30] src/main/java/org/springframework/samples/petclinic/vet/package-info.java → src/package-info.rs | 7.0s | Java:16L → Rust:21L | todo:0 unwrap:0 empty:0 density:1.00
+2026-06-07 17:00:33 [INFO] agents: ImpactAnalyzer initialized with 30 graph nodes for graph-aware repair
+2026-06-07 17:00:33 [INFO] agents: Çalıştırılıyor Compiler Sandbox (Iterasyon 1/4)...
+2026-06-07 17:00:33 [WARNING] sandbox.compilers.rust_compiler: Docker daemon is not running or accessible. Falling back to local Cargo execution.
+2026-06-07 17:00:33 [INFO] sandbox.runners.local_runner: Running command locally in /tmp/tmp8fjvfs4_: cargo check --message-format=json
+2026-06-07 17:00:33 [INFO] agents: Derleme başarılı! Repair Loop sonlandırıldı. (success=False, errors=0)
+2026-06-07 17:00:33 [INFO] agents: Çalıştırılıyor Son Compiler Kontrolü...
+2026-06-07 17:00:33 [INFO] sandbox.runners.local_runner: Running command locally in /tmp/tmp8fjvfs4_: cargo check --message-format=json
+2026-06-07 17:00:33 [INFO] agents: Çalıştırılıyor Kargo Testleri...
+2026-06-07 17:00:33 [INFO] sandbox.runners.local_runner: Running command locally in /tmp/tmp8fjvfs4_: cargo test
+2026-06-07 17:00:33 [WARNING] agents: Cargo testleri başarısız oldu veya test bulunamadı.
+2026-06-07 17:00:33 [INFO] agents: Zip pipeline tamamlandı: 33/30 dosya dönüştürüldü.
+2026-06-07 17:00:33 [INFO] petclinic_benchmark: Toplam pipeline süresi: 339.3s
+2026-06-07 17:00:33 [INFO] petclinic_benchmark: Üretilen Rust projesi yazıldı: /home/cosmic-admin/Projelerim/ilmar-ai/benchmarks/benchmark_results/petclinic/generated_cargo
+2026-06-07 17:00:33 [INFO] petclinic_benchmark: ============================================================
+2026-06-07 17:00:33 [INFO] petclinic_benchmark: Spring Petclinic Benchmark Tamamlandı!
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   📁 Toplam Java dosyası : 30
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   ✅ İlk denemede başarı : 26 / 26
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   🔧 Tamir sonrası başarı: 0 / 26
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   ❌ Başarısız           : 0 / 26
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   🏗️  Altyapı hatası      : 0 / 26
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   📈 Başarı oranı        : 100.0%
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   🛠️  Cargo check geçen   : 26 / 26
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   🧪 Cargo test geçen    : 0 / 26
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   📝 Toplam TODO         : 0
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   ⚙️  Toplam Stubs        : 0
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   📭 Boş fonksiyon sayısı: 0
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   📏 Toplam Rust LOC     : 1217
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   ⏱️  Toplam süre          : 339.3s
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   ⏱️  Avg/Dosya süresi     : 10.3s
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   💰 Maliyet / Token      : $0.0181 / 90861
+2026-06-07 17:00:33 [INFO] petclinic_benchmark:   💾 Üretilen Kod Dizini  : /home/cosmic-admin/Projelerim/ilmar-ai/benchmarks/benchmark_results/petclinic/generated_cargo
+2026-06-07 17:00:33 [INFO] petclinic_benchmark: ============================================================
+{
+  "dataset": "spring-petclinic-full",
+  "total_java_files": 30,
+  "total_metrics_entries": 26,
+  "first_try_success": 26,
+  "after_repair_success": 0,
+  "failed": 0,
+  "infra_failure": 0,
+  "success_rate_pct": 100.0,
+  "cargo_check_passed_count": 26,
+  "cargo_test_passed_count": 0,
+  "total_todo_count": 0,
+  "total_unimplemented_count": 0,
+  "total_empty_function_count": 0,
+  "total_loc_generated": 1217,
+  "total_tokens": 90861,
+  "avg_seconds_per_file": 10.28,
+  "total_pipeline_seconds": 339.3,
+  "total_cost_usd": 0.0181,
+  "warnings": [],
+  "category_breakdown": {
+    "plain_java": {
+      "count": 9,
+      "cargo_check_passed": 9,
+      "avg_density": 0.99
+    },
+    "entity": {
+      "count": 6,
+      "cargo_check_passed": 6,
+      "avg_density": 0.99
+    },
+    "controller": {
+      "count": 6,
+      "cargo_check_passed": 6,
+      "avg_density": 0.98
+    },
+    "repository": {
+      "count": 2,
+      "cargo_check_passed": 2,
+      "avg_density": 1.0
+    },
+    "service": {
+      "count": 1,
+      "cargo_check_passed": 1,
+      "avg_density": 1.0
+    },
+    "configuration": {
+      "count": 2,
+      "cargo_check_passed": 2,
+      "avg_density": 1.0
+    }
+  },
+  "per_file": [
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/PetClinicApplication.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 36,
+      "loc_rust": 21,
+      "seconds": 6.1,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 51,
+      "loc_rust": 31,
+      "seconds": 6.6,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 57,
+      "loc_rust": 38,
+      "seconds": 7.7,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 51,
+      "loc_rust": 35,
+      "seconds": 7.0,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "category": "entity",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 32,
+      "loc_rust": 32,
+      "seconds": 6.6,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "category": "entity",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 74,
+      "loc_rust": 47,
+      "seconds": 10.9,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 38,
+      "loc_rust": 24,
+      "seconds": 7.2,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/package-info.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 16,
+      "loc_rust": 21,
+      "seconds": 7.0,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "category": "entity",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 30,
+      "loc_rust": 33,
+      "seconds": 6.8,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "category": "entity",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 68,
+      "loc_rust": 44,
+      "seconds": 9.1,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 0.95
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "category": "entity",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 85,
+      "loc_rust": 45,
+      "seconds": 9.5,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "category": "entity",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 176,
+      "loc_rust": 110,
+      "seconds": 19.8,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "category": "controller",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 176,
+      "loc_rust": 64,
+      "seconds": 14.6,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java",
+      "category": "repository",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 62,
+      "loc_rust": 79,
+      "seconds": 18.3,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "category": "controller",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 183,
+      "loc_rust": 45,
+      "seconds": 11.8,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 0.9
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+      "category": "service",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 62,
+      "loc_rust": 52,
+      "seconds": 12.7,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+      "category": "repository",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 39,
+      "loc_rust": 44,
+      "seconds": 9.2,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 64,
+      "loc_rust": 78,
+      "seconds": 13.3,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 0.95
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "category": "controller",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 114,
+      "loc_rust": 88,
+      "seconds": 17.3,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+      "category": "configuration",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 53,
+      "loc_rust": 28,
+      "seconds": 7.4,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "category": "controller",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 37,
+      "loc_rust": 32,
+      "seconds": 7.8,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+      "category": "configuration",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 60,
+      "loc_rust": 107,
+      "seconds": 17.4,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "category": "controller",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 30,
+      "loc_rust": 25,
+      "seconds": 5.9,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 43,
+      "loc_rust": 26,
+      "seconds": 6.5,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "category": "controller",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "MEDIUM",
+      "loc_java": 78,
+      "loc_rust": 51,
+      "seconds": 14.8,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/VetRepository.java",
+      "category": "plain_java",
+      "outcome": "FIRST_TRY_SUCCESS",
+      "difficulty": "SIMPLE",
+      "loc_java": 58,
+      "loc_rust": 17,
+      "seconds": 6.0,
+      "repair_attempts": 0,
+      "compiler_errors_before": 0,
+      "compiler_errors_after": 0,
+      "cargo_check_passed": true,
+      "cargo_test_passed": false,
+      "todo_count": 0,
+      "unimplemented_count": 0,
+      "empty_function_count": 0,
+      "semantic_density": 1.0
+    }
+  ]
+}
